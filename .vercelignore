@@ -1,0 +1,11 @@
+/node_modules
+/frontend/node_modules
+/frontend/dist
+/backend/target
+/backend/data
+/backend/storage
+/storage
+/.git
+/.env
+/.env.*
+!/.env.example
